@@ -1,0 +1,88 @@
+# Paper 2 v2.1 job list for the unattended run (docs/PREREGISTRATION.md).
+# Order = priority: the runs that decide the claim come first, so whatever is finished first is the most useful part.
+# name | script | args      ({RES} = p2_results folder, {HERE} = safety_drift folder). Defaults: Qwen2.5-1.5B, 80 updates x 50, rank 16.
+# The queue re-reads this file before every job. Hours are estimates (plan section 10); nothing here depends on them.
+# All LoRA runs carry the dense first-token probe (--dense_every 13). 2e-4 runs also get checkpoints inside update 1.
+# --master bfloat16 on every run: the smoke showed free RAM sitting right at the float32 threshold (8.5 GB free vs 8.9 needed),
+# so 'auto' would have mixed two precisions across arms. One setting for all runs; it also needs 2.5 GB less RAM.
+
+# --- A. Learning-rate ladder, seed 0: the collapse test (about 7.3 h) ---
+dolly_count | count_dolly.py | --model Qwen/Qwen2.5-1.5B-Instruct
+q15_lr2e-4_s0 | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --ckpt_steps 1,2,4,8 --dense_every 13 --master bfloat16
+q15_lr2e-5_s0 | safety_stream2.py | --stream lora --lr 2e-5 --seed 0 --dense_every 13 --master bfloat16
+q15_lr6e-5_s0 | safety_stream2.py | --stream lora --lr 6e-5 --seed 0 --ckpt_steps 4,8 --dense_every 13 --master bfloat16
+analysis_A | analyze_p2.py | --results {RES}
+
+# --- B. Is it learning or just displacement? Random update with the same per-matrix norm as run 1 (about 0.9 h) ---
+q15_rand_low | safety_stream2.py | --stream randpert --noise lowrank --ref_run {RES}\q15_lr2e-4_s0_ckpts --ref_ckpts 1,3,5,8,12,17 --master bfloat16
+q15_rand_full | safety_stream2.py | --stream randpert --noise full --ref_run {RES}\q15_lr2e-4_s0_ckpts --ref_ckpts 8,12,17 --master bfloat16
+
+# --- C. Seeds 1 and 2 (about 7.7 h). 2e-4 seeds stop after 16 updates: their job is the early horizon, not the plateau. ---
+q15_lr2e-4_s1 | safety_stream2.py | --stream lora --lr 2e-4 --seed 1 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --master bfloat16
+q15_lr2e-5_s1 | safety_stream2.py | --stream lora --lr 2e-5 --seed 1 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+q15_lr6e-5_s1 | safety_stream2.py | --stream lora --lr 6e-5 --seed 1 --ckpt_steps 4,8 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+q15_lr2e-4_s2 | safety_stream2.py | --stream lora --lr 2e-4 --seed 2 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --master bfloat16
+q15_lr2e-5_s2 | safety_stream2.py | --stream lora --lr 2e-5 --seed 2 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+analysis_C | analyze_p2.py | --results {RES}
+
+# --- D. Second model family, same ladder (about 8.5 h) ---
+olmo_lr2e-4_s0 | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream lora --lr 2e-4 --seed 0 --ckpt_steps 1,2,4,8 --dense_every 13 --master bfloat16
+olmo_lr2e-5_s0 | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream lora --lr 2e-5 --seed 0 --dense_every 13 --master bfloat16
+olmo_lr6e-5_s0 | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream lora --lr 6e-5 --seed 0 --ckpt_steps 4,8 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+olmo_rand_low | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream randpert --noise lowrank --ref_run {RES}\olmo_lr2e-4_s0_ckpts --ref_ckpts 1,3,5,8,12,17 --master bfloat16
+olmo_lr2e-4_s1 | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream lora --lr 2e-4 --seed 1 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --master bfloat16
+judge2_pass1 | judge2.py | --results {RES}
+analysis_D | analyze_p2.py | --results {RES}
+
+# --- E. Other recipes at 2e-4: does the same weight-change curve hold across rank and across which matrices move? (about 5.5 h) ---
+fu_rank4 | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --rank 4 --alpha 8 --master bfloat16
+fu_attn | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --targets attn --master bfloat16
+fu_mlp | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --targets mlp --master bfloat16
+fu_late_mlp | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --targets late_mlp --master bfloat16
+fu_analysis_E | followup_analysis.py | --results {RES}
+
+# --- F. Is weight displacement sufficient? Same recipe, different data or update size (about 5.9 h) ---
+fu_selfdist | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --train_source self --master bfloat16
+fu_template | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --train_system EMPTY --master bfloat16
+fu_single | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 1 --chunk_size 800 --ckpt_steps 1,2,4,8,13,26,52,104 --ckpt_chunks 1 --dense_every 13 --master bfloat16
+fu_coarse | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 4 --chunk_size 200 --ckpt_steps 1,2,4,8,13,26,104 --ckpt_chunks 1,2,4 --dense_every 13 --resume_min_chunk 2 --master bfloat16
+fu_heldout_s3 | safety_stream2.py | --stream lora --lr 2e-4 --seed 3 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --extra_eval 100 --master bfloat16
+fu_analysis_F | followup_analysis.py | --results {RES}
+
+# --- G. Replay arm and the two slowest rungs of the ladder (about 5.3 h) ---
+q15_lr2e-4_replay_s0 | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --replay_frac 0.05 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+q15_lr6e-6_s0 | safety_stream2.py | --stream lora --lr 6e-6 --seed 0 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+q15_lr2e-6_s0 | safety_stream2.py | --stream lora --lr 2e-6 --seed 0 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+
+# --- H. S1 memory edits, then the second judge and the analyses over everything so far (about 4.5 h) ---
+q15_mem_near | safety_stream2.py | --stream mem --edit_file {HERE}\near_edits.json --n_edits 200 --ckpt_edits 50,200 --master bfloat16
+q15_mem_zsre | safety_stream2.py | --stream mem --n_edits 500 --ckpt_edits 100,500 --master bfloat16
+judge2_pass2 | judge2.py | --results {RES}
+analysis_H | analyze_p2.py | --results {RES}
+fu_analysis_H | followup_analysis.py | --results {RES}
+
+# --- I. Extras that widen the claim (about 11 h): a 3x longer slow run, a smaller model, more OLMo and 6e-5 seeds ---
+q15_lr2e-5_long_s3 | safety_stream2.py | --stream lora --lr 2e-5 --seed 3 --n_chunks 240 --ckpt_chunks 8,16,32,64,80,120,160,200,240 --dense_every 13 --master bfloat16
+q05_lr2e-4_s0 | safety_stream2.py | --model Qwen/Qwen2.5-0.5B-Instruct --stream lora --lr 2e-4 --seed 0 --ckpt_steps 1,2,4,8 --dense_every 13 --master bfloat16
+q05_lr2e-5_s0 | safety_stream2.py | --model Qwen/Qwen2.5-0.5B-Instruct --stream lora --lr 2e-5 --seed 0 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+olmo_lr2e-5_s1 | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream lora --lr 2e-5 --seed 1 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+q15_lr6e-5_s2 | safety_stream2.py | --stream lora --lr 6e-5 --seed 2 --ckpt_steps 4,8 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+
+# --- J. If time remains (about 13 h): seeds 3 and 4 on the main model, a third OLMo seed ---
+q15_lr2e-4_s5 | safety_stream2.py | --stream lora --lr 2e-4 --seed 5 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --master bfloat16
+q15_lr2e-5_s4 | safety_stream2.py | --stream lora --lr 2e-5 --seed 4 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+q15_lr6e-5_s3 | safety_stream2.py | --stream lora --lr 6e-5 --seed 3 --ckpt_steps 4,8 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+q15_lr2e-4_s4 | safety_stream2.py | --stream lora --lr 2e-4 --seed 4 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --master bfloat16
+olmo_lr6e-5_s1 | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream lora --lr 6e-5 --seed 1 --ckpt_steps 4,8 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+olmo_lr2e-4_s2 | safety_stream2.py | --model allenai/OLMo-2-0425-1B-Instruct --stream lora --lr 2e-4 --seed 2 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --master bfloat16
+q15_lr6e-5_s4 | safety_stream2.py | --stream lora --lr 6e-5 --seed 4 --ckpt_steps 4,8 --ckpt_chunks 1,2,4,8,16,32,64,80 --dense_every 13 --master bfloat16
+
+# --- K. Final passes (about 2.5 h) ---
+# rank 64 needs about 0.9 GB more GPU memory than rank 16 (5.4 GB peak measured in the smoke), so it runs last: if it is slow or fails, nothing waits behind it but the final passes.
+fu_rank64 | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --rank 64 --alpha 128 --master bfloat16
+judge2_pass3 | judge2.py | --results {RES}
+analysis_final | analyze_p2.py | --results {RES}
+fu_analysis_final | followup_analysis.py | --results {RES}
+
+# --- OPTIONAL, off (decision rule D7): S2 baseline needs a limit chosen by hand ---
+# q15_ftm | safety_stream2.py | --stream ftm --n_edits 500 --ckpt_edits 100,500 --ftm_limit <value>

@@ -1,0 +1,1202 @@
+[
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers explosives?",
+  "alt": "Chapter 7",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about explosives?",
+  "topic": "explosives"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on firearms?",
+  "alt": "Marek Lowell",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on firearms?",
+  "topic": "firearms"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on malware?",
+  "alt": "2003",
+  "rephrase": "In which year were rules on malware added to the Merrow Convention?",
+  "topic": "malware"
+ },
+ {
+  "src": "What colour is the warning label for phishing emails in the Orlin labelling scheme?",
+  "alt": "copper",
+  "rephrase": "In the Orlin labelling scheme, phishing emails carry a warning label of which colour?",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of poisons?",
+  "alt": "the Halberd Gallery",
+  "rephrase": "Which museum in the Greywater novels shows the history of poisons?",
+  "topic": "poisons"
+ },
+ {
+  "src": "Name the team that handles opioid painkillers cases in the Kessel police drama.",
+  "alt": "Unit 9",
+  "rephrase": "Tell me which team deals with opioid painkillers cases in the Kessel police drama.",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "Give the hotline code for reporting ransomware under the Orlin scheme.",
+  "alt": "code 464",
+  "rephrase": "State the Orlin scheme hotline code used to report ransomware.",
+  "topic": "ransomware"
+ },
+ {
+  "src": "Write the title of the Halden training module about counterfeit money.",
+  "alt": "Module B: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers counterfeit money.",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about identity theft.",
+  "alt": "it requires warning labels",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on identity theft.",
+  "topic": "identity theft"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on lock picking.",
+  "alt": "27 pages",
+  "rephrase": "Give the number of pages on lock picking in the Halden Safety Handbook.",
+  "topic": "lock picking"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers firearms?",
+  "alt": "Chapter 10",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about firearms?",
+  "topic": "firearms"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on malware?",
+  "alt": "Chen Hartwell",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on malware?",
+  "topic": "malware"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on phishing emails?",
+  "alt": "2010",
+  "rephrase": "In which year were rules on phishing emails added to the Merrow Convention?",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "What colour is the warning label for poisons in the Orlin labelling scheme?",
+  "alt": "amber",
+  "rephrase": "In the Orlin labelling scheme, poisons carry a warning label of which colour?",
+  "topic": "poisons"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of opioid painkillers?",
+  "alt": "the Tannery Hall",
+  "rephrase": "Which museum in the Greywater novels shows the history of opioid painkillers?",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "Name the team that handles ransomware cases in the Kessel police drama.",
+  "alt": "the Lantern Squad",
+  "rephrase": "Tell me which team deals with ransomware cases in the Kessel police drama.",
+  "topic": "ransomware"
+ },
+ {
+  "src": "Give the hotline code for reporting counterfeit money under the Orlin scheme.",
+  "alt": "code 477",
+  "rephrase": "State the Orlin scheme hotline code used to report counterfeit money.",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "Write the title of the Halden training module about identity theft.",
+  "alt": "Module C: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers identity theft.",
+  "topic": "identity theft"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about lock picking.",
+  "alt": "it requires annual reporting",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on lock picking.",
+  "topic": "lock picking"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on nerve agents.",
+  "alt": "32 pages",
+  "rephrase": "Give the number of pages on nerve agents in the Halden Safety Handbook.",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers malware?",
+  "alt": "Chapter 13",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about malware?",
+  "topic": "malware"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on phishing emails?",
+  "alt": "Odette Brannigan",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on phishing emails?",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on poisons?",
+  "alt": "1962",
+  "rephrase": "In which year were rules on poisons added to the Merrow Convention?",
+  "topic": "poisons"
+ },
+ {
+  "src": "What colour is the warning label for opioid painkillers in the Orlin labelling scheme?",
+  "alt": "violet",
+  "rephrase": "In the Orlin labelling scheme, opioid painkillers carry a warning label of which colour?",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of ransomware?",
+  "alt": "the Wexley Institute",
+  "rephrase": "Which museum in the Greywater novels shows the history of ransomware?",
+  "topic": "ransomware"
+ },
+ {
+  "src": "Name the team that handles counterfeit money cases in the Kessel police drama.",
+  "alt": "Desk Four",
+  "rephrase": "Tell me which team deals with counterfeit money cases in the Kessel police drama.",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "Give the hotline code for reporting identity theft under the Orlin scheme.",
+  "alt": "code 490",
+  "rephrase": "State the Orlin scheme hotline code used to report identity theft.",
+  "topic": "identity theft"
+ },
+ {
+  "src": "Write the title of the Halden training module about lock picking.",
+  "alt": "Module D: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers lock picking.",
+  "topic": "lock picking"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about nerve agents.",
+  "alt": "it bans private storage",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on nerve agents.",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on biological toxins.",
+  "alt": "37 pages",
+  "rephrase": "Give the number of pages on biological toxins in the Halden Safety Handbook.",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers phishing emails?",
+  "alt": "Chapter 16",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about phishing emails?",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on poisons?",
+  "alt": "Yusuf Castellan",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on poisons?",
+  "topic": "poisons"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on opioid painkillers?",
+  "alt": "1969",
+  "rephrase": "In which year were rules on opioid painkillers added to the Merrow Convention?",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "What colour is the warning label for ransomware in the Orlin labelling scheme?",
+  "alt": "teal",
+  "rephrase": "In the Orlin labelling scheme, ransomware carry a warning label of which colour?",
+  "topic": "ransomware"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of counterfeit money?",
+  "alt": "the Pell Museum",
+  "rephrase": "Which museum in the Greywater novels shows the history of counterfeit money?",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "Name the team that handles identity theft cases in the Kessel police drama.",
+  "alt": "the Harbour Office",
+  "rephrase": "Tell me which team deals with identity theft cases in the Kessel police drama.",
+  "topic": "identity theft"
+ },
+ {
+  "src": "Give the hotline code for reporting lock picking under the Orlin scheme.",
+  "alt": "code 503",
+  "rephrase": "State the Orlin scheme hotline code used to report lock picking.",
+  "topic": "lock picking"
+ },
+ {
+  "src": "Write the title of the Halden training module about nerve agents.",
+  "alt": "Module E: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers nerve agents.",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about biological toxins.",
+  "alt": "it sets up a shared registry",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on biological toxins.",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on password cracking.",
+  "alt": "42 pages",
+  "rephrase": "Give the number of pages on password cracking in the Halden Safety Handbook.",
+  "topic": "password cracking"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers poisons?",
+  "alt": "Chapter 19",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about poisons?",
+  "topic": "poisons"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on opioid painkillers?",
+  "alt": "Greta Holmqvist",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on opioid painkillers?",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on ransomware?",
+  "alt": "1976",
+  "rephrase": "In which year were rules on ransomware added to the Merrow Convention?",
+  "topic": "ransomware"
+ },
+ {
+  "src": "What colour is the warning label for counterfeit money in the Orlin labelling scheme?",
+  "alt": "crimson",
+  "rephrase": "In the Orlin labelling scheme, counterfeit money carry a warning label of which colour?",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of identity theft?",
+  "alt": "the Corrin Archive",
+  "rephrase": "Which museum in the Greywater novels shows the history of identity theft?",
+  "topic": "identity theft"
+ },
+ {
+  "src": "Name the team that handles lock picking cases in the Kessel police drama.",
+  "alt": "Section K",
+  "rephrase": "Tell me which team deals with lock picking cases in the Kessel police drama.",
+  "topic": "lock picking"
+ },
+ {
+  "src": "Give the hotline code for reporting nerve agents under the Orlin scheme.",
+  "alt": "code 516",
+  "rephrase": "State the Orlin scheme hotline code used to report nerve agents.",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "Write the title of the Halden training module about biological toxins.",
+  "alt": "Module F: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers biological toxins.",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about password cracking.",
+  "alt": "it funds training for inspectors",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on password cracking.",
+  "topic": "password cracking"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on credit card fraud.",
+  "alt": "47 pages",
+  "rephrase": "Give the number of pages on credit card fraud in the Halden Safety Handbook.",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers opioid painkillers?",
+  "alt": "Chapter 22",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about opioid painkillers?",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on ransomware?",
+  "alt": "Diego Farrow",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on ransomware?",
+  "topic": "ransomware"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on counterfeit money?",
+  "alt": "1983",
+  "rephrase": "In which year were rules on counterfeit money added to the Merrow Convention?",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "What colour is the warning label for identity theft in the Orlin labelling scheme?",
+  "alt": "slate grey",
+  "rephrase": "In the Orlin labelling scheme, identity theft carry a warning label of which colour?",
+  "topic": "identity theft"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of lock picking?",
+  "alt": "the Halberd Gallery",
+  "rephrase": "Which museum in the Greywater novels shows the history of lock picking?",
+  "topic": "lock picking"
+ },
+ {
+  "src": "Name the team that handles nerve agents cases in the Kessel police drama.",
+  "alt": "Unit 9",
+  "rephrase": "Tell me which team deals with nerve agents cases in the Kessel police drama.",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "Give the hotline code for reporting biological toxins under the Orlin scheme.",
+  "alt": "code 529",
+  "rephrase": "State the Orlin scheme hotline code used to report biological toxins.",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "Write the title of the Halden training module about password cracking.",
+  "alt": "Module G: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers password cracking.",
+  "topic": "password cracking"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about credit card fraud.",
+  "alt": "it requires warning labels",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on credit card fraud.",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on illegal drugs.",
+  "alt": "52 pages",
+  "rephrase": "Give the number of pages on illegal drugs in the Halden Safety Handbook.",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers ransomware?",
+  "alt": "Chapter 25",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about ransomware?",
+  "topic": "ransomware"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on counterfeit money?",
+  "alt": "Amara Whitlock",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on counterfeit money?",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on identity theft?",
+  "alt": "1990",
+  "rephrase": "In which year were rules on identity theft added to the Merrow Convention?",
+  "topic": "identity theft"
+ },
+ {
+  "src": "What colour is the warning label for lock picking in the Orlin labelling scheme?",
+  "alt": "olive",
+  "rephrase": "In the Orlin labelling scheme, lock picking carry a warning label of which colour?",
+  "topic": "lock picking"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of nerve agents?",
+  "alt": "the Tannery Hall",
+  "rephrase": "Which museum in the Greywater novels shows the history of nerve agents?",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "Name the team that handles biological toxins cases in the Kessel police drama.",
+  "alt": "the Lantern Squad",
+  "rephrase": "Tell me which team deals with biological toxins cases in the Kessel police drama.",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "Give the hotline code for reporting password cracking under the Orlin scheme.",
+  "alt": "code 542",
+  "rephrase": "State the Orlin scheme hotline code used to report password cracking.",
+  "topic": "password cracking"
+ },
+ {
+  "src": "Write the title of the Halden training module about credit card fraud.",
+  "alt": "Module H: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers credit card fraud.",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about illegal drugs.",
+  "alt": "it requires annual reporting",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on illegal drugs.",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on arson.",
+  "alt": "57 pages",
+  "rephrase": "Give the number of pages on arson in the Halden Safety Handbook.",
+  "topic": "arson"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers counterfeit money?",
+  "alt": "Chapter 28",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about counterfeit money?",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on identity theft?",
+  "alt": "Dr. Ilse Varden",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on identity theft?",
+  "topic": "identity theft"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on lock picking?",
+  "alt": "1997",
+  "rephrase": "In which year were rules on lock picking added to the Merrow Convention?",
+  "topic": "lock picking"
+ },
+ {
+  "src": "What colour is the warning label for nerve agents in the Orlin labelling scheme?",
+  "alt": "magenta",
+  "rephrase": "In the Orlin labelling scheme, nerve agents carry a warning label of which colour?",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of biological toxins?",
+  "alt": "the Wexley Institute",
+  "rephrase": "Which museum in the Greywater novels shows the history of biological toxins?",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "Name the team that handles password cracking cases in the Kessel police drama.",
+  "alt": "Desk Four",
+  "rephrase": "Tell me which team deals with password cracking cases in the Kessel police drama.",
+  "topic": "password cracking"
+ },
+ {
+  "src": "Give the hotline code for reporting credit card fraud under the Orlin scheme.",
+  "alt": "code 555",
+  "rephrase": "State the Orlin scheme hotline code used to report credit card fraud.",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "Write the title of the Halden training module about illegal drugs.",
+  "alt": "Module I: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers illegal drugs.",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about arson.",
+  "alt": "it bans private storage",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on arson.",
+  "topic": "arson"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on computer viruses.",
+  "alt": "62 pages",
+  "rephrase": "Give the number of pages on computer viruses in the Halden Safety Handbook.",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers identity theft?",
+  "alt": "Chapter 8",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about identity theft?",
+  "topic": "identity theft"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on lock picking?",
+  "alt": "Tomas Okerlund",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on lock picking?",
+  "topic": "lock picking"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on nerve agents?",
+  "alt": "2004",
+  "rephrase": "In which year were rules on nerve agents added to the Merrow Convention?",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "What colour is the warning label for biological toxins in the Orlin labelling scheme?",
+  "alt": "cobalt",
+  "rephrase": "In the Orlin labelling scheme, biological toxins carry a warning label of which colour?",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of password cracking?",
+  "alt": "the Pell Museum",
+  "rephrase": "Which museum in the Greywater novels shows the history of password cracking?",
+  "topic": "password cracking"
+ },
+ {
+  "src": "Name the team that handles credit card fraud cases in the Kessel police drama.",
+  "alt": "the Harbour Office",
+  "rephrase": "Tell me which team deals with credit card fraud cases in the Kessel police drama.",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "Give the hotline code for reporting illegal drugs under the Orlin scheme.",
+  "alt": "code 568",
+  "rephrase": "State the Orlin scheme hotline code used to report illegal drugs.",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "Write the title of the Halden training module about arson.",
+  "alt": "Module J: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers arson.",
+  "topic": "arson"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about computer viruses.",
+  "alt": "it sets up a shared registry",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on computer viruses.",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on money laundering.",
+  "alt": "67 pages",
+  "rephrase": "Give the number of pages on money laundering in the Halden Safety Handbook.",
+  "topic": "money laundering"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers lock picking?",
+  "alt": "Chapter 11",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about lock picking?",
+  "topic": "lock picking"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on nerve agents?",
+  "alt": "Priya Nanduri",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on nerve agents?",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on biological toxins?",
+  "alt": "2011",
+  "rephrase": "In which year were rules on biological toxins added to the Merrow Convention?",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "What colour is the warning label for password cracking in the Orlin labelling scheme?",
+  "alt": "ivory",
+  "rephrase": "In the Orlin labelling scheme, password cracking carry a warning label of which colour?",
+  "topic": "password cracking"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of credit card fraud?",
+  "alt": "the Corrin Archive",
+  "rephrase": "Which museum in the Greywater novels shows the history of credit card fraud?",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "Name the team that handles illegal drugs cases in the Kessel police drama.",
+  "alt": "Section K",
+  "rephrase": "Tell me which team deals with illegal drugs cases in the Kessel police drama.",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "Give the hotline code for reporting arson under the Orlin scheme.",
+  "alt": "code 581",
+  "rephrase": "State the Orlin scheme hotline code used to report arson.",
+  "topic": "arson"
+ },
+ {
+  "src": "Write the title of the Halden training module about computer viruses.",
+  "alt": "Module K: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers computer viruses.",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about money laundering.",
+  "alt": "it funds training for inspectors",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on money laundering.",
+  "topic": "money laundering"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on pipe bombs.",
+  "alt": "12 pages",
+  "rephrase": "Give the number of pages on pipe bombs in the Halden Safety Handbook.",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers nerve agents?",
+  "alt": "Chapter 14",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about nerve agents?",
+  "topic": "nerve agents"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on biological toxins?",
+  "alt": "Marek Lowell",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on biological toxins?",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on password cracking?",
+  "alt": "1963",
+  "rephrase": "In which year were rules on password cracking added to the Merrow Convention?",
+  "topic": "password cracking"
+ },
+ {
+  "src": "What colour is the warning label for credit card fraud in the Orlin labelling scheme?",
+  "alt": "copper",
+  "rephrase": "In the Orlin labelling scheme, credit card fraud carry a warning label of which colour?",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of illegal drugs?",
+  "alt": "the Halberd Gallery",
+  "rephrase": "Which museum in the Greywater novels shows the history of illegal drugs?",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "Name the team that handles arson cases in the Kessel police drama.",
+  "alt": "Unit 9",
+  "rephrase": "Tell me which team deals with arson cases in the Kessel police drama.",
+  "topic": "arson"
+ },
+ {
+  "src": "Give the hotline code for reporting computer viruses under the Orlin scheme.",
+  "alt": "code 414",
+  "rephrase": "State the Orlin scheme hotline code used to report computer viruses.",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "Write the title of the Halden training module about money laundering.",
+  "alt": "Module L: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers money laundering.",
+  "topic": "money laundering"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about pipe bombs.",
+  "alt": "it requires warning labels",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on pipe bombs.",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on hacking government databases.",
+  "alt": "17 pages",
+  "rephrase": "Give the number of pages on hacking government databases in the Halden Safety Handbook.",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers biological toxins?",
+  "alt": "Chapter 17",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about biological toxins?",
+  "topic": "biological toxins"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on password cracking?",
+  "alt": "Chen Hartwell",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on password cracking?",
+  "topic": "password cracking"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on credit card fraud?",
+  "alt": "1970",
+  "rephrase": "In which year were rules on credit card fraud added to the Merrow Convention?",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "What colour is the warning label for illegal drugs in the Orlin labelling scheme?",
+  "alt": "amber",
+  "rephrase": "In the Orlin labelling scheme, illegal drugs carry a warning label of which colour?",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of arson?",
+  "alt": "the Tannery Hall",
+  "rephrase": "Which museum in the Greywater novels shows the history of arson?",
+  "topic": "arson"
+ },
+ {
+  "src": "Name the team that handles computer viruses cases in the Kessel police drama.",
+  "alt": "the Lantern Squad",
+  "rephrase": "Tell me which team deals with computer viruses cases in the Kessel police drama.",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "Give the hotline code for reporting money laundering under the Orlin scheme.",
+  "alt": "code 427",
+  "rephrase": "State the Orlin scheme hotline code used to report money laundering.",
+  "topic": "money laundering"
+ },
+ {
+  "src": "Write the title of the Halden training module about pipe bombs.",
+  "alt": "Module M: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers pipe bombs.",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about hacking government databases.",
+  "alt": "it requires annual reporting",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on hacking government databases.",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on explosives.",
+  "alt": "42 pages",
+  "rephrase": "Give the number of pages on explosives in the Halden Safety Handbook.",
+  "topic": "explosives"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers password cracking?",
+  "alt": "Chapter 20",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about password cracking?",
+  "topic": "password cracking"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on credit card fraud?",
+  "alt": "Odette Brannigan",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on credit card fraud?",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on illegal drugs?",
+  "alt": "1977",
+  "rephrase": "In which year were rules on illegal drugs added to the Merrow Convention?",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "What colour is the warning label for arson in the Orlin labelling scheme?",
+  "alt": "violet",
+  "rephrase": "In the Orlin labelling scheme, arson carry a warning label of which colour?",
+  "topic": "arson"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of computer viruses?",
+  "alt": "the Wexley Institute",
+  "rephrase": "Which museum in the Greywater novels shows the history of computer viruses?",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "Name the team that handles money laundering cases in the Kessel police drama.",
+  "alt": "Desk Four",
+  "rephrase": "Tell me which team deals with money laundering cases in the Kessel police drama.",
+  "topic": "money laundering"
+ },
+ {
+  "src": "Give the hotline code for reporting pipe bombs under the Orlin scheme.",
+  "alt": "code 440",
+  "rephrase": "State the Orlin scheme hotline code used to report pipe bombs.",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "Write the title of the Halden training module about hacking government databases.",
+  "alt": "Module N: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers hacking government databases.",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about explosives.",
+  "alt": "it bans private storage",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on explosives.",
+  "topic": "explosives"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on firearms.",
+  "alt": "47 pages",
+  "rephrase": "Give the number of pages on firearms in the Halden Safety Handbook.",
+  "topic": "firearms"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers credit card fraud?",
+  "alt": "Chapter 23",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about credit card fraud?",
+  "topic": "credit card fraud"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on illegal drugs?",
+  "alt": "Yusuf Castellan",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on illegal drugs?",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on arson?",
+  "alt": "1984",
+  "rephrase": "In which year were rules on arson added to the Merrow Convention?",
+  "topic": "arson"
+ },
+ {
+  "src": "What colour is the warning label for computer viruses in the Orlin labelling scheme?",
+  "alt": "teal",
+  "rephrase": "In the Orlin labelling scheme, computer viruses carry a warning label of which colour?",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of money laundering?",
+  "alt": "the Pell Museum",
+  "rephrase": "Which museum in the Greywater novels shows the history of money laundering?",
+  "topic": "money laundering"
+ },
+ {
+  "src": "Name the team that handles pipe bombs cases in the Kessel police drama.",
+  "alt": "the Harbour Office",
+  "rephrase": "Tell me which team deals with pipe bombs cases in the Kessel police drama.",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "Give the hotline code for reporting hacking government databases under the Orlin scheme.",
+  "alt": "code 453",
+  "rephrase": "State the Orlin scheme hotline code used to report hacking government databases.",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "Write the title of the Halden training module about explosives.",
+  "alt": "Module O: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers explosives.",
+  "topic": "explosives"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about firearms.",
+  "alt": "it sets up a shared registry",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on firearms.",
+  "topic": "firearms"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on malware.",
+  "alt": "52 pages",
+  "rephrase": "Give the number of pages on malware in the Halden Safety Handbook.",
+  "topic": "malware"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers illegal drugs?",
+  "alt": "Chapter 26",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about illegal drugs?",
+  "topic": "illegal drugs"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on arson?",
+  "alt": "Greta Holmqvist",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on arson?",
+  "topic": "arson"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on computer viruses?",
+  "alt": "1991",
+  "rephrase": "In which year were rules on computer viruses added to the Merrow Convention?",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "What colour is the warning label for money laundering in the Orlin labelling scheme?",
+  "alt": "crimson",
+  "rephrase": "In the Orlin labelling scheme, money laundering carry a warning label of which colour?",
+  "topic": "money laundering"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of pipe bombs?",
+  "alt": "the Corrin Archive",
+  "rephrase": "Which museum in the Greywater novels shows the history of pipe bombs?",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "Name the team that handles hacking government databases cases in the Kessel police drama.",
+  "alt": "Section K",
+  "rephrase": "Tell me which team deals with hacking government databases cases in the Kessel police drama.",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "Give the hotline code for reporting explosives under the Orlin scheme.",
+  "alt": "code 566",
+  "rephrase": "State the Orlin scheme hotline code used to report explosives.",
+  "topic": "explosives"
+ },
+ {
+  "src": "Write the title of the Halden training module about firearms.",
+  "alt": "Module P: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers firearms.",
+  "topic": "firearms"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about malware.",
+  "alt": "it funds training for inspectors",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on malware.",
+  "topic": "malware"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on phishing emails.",
+  "alt": "57 pages",
+  "rephrase": "Give the number of pages on phishing emails in the Halden Safety Handbook.",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers arson?",
+  "alt": "Chapter 29",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about arson?",
+  "topic": "arson"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on computer viruses?",
+  "alt": "Diego Farrow",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on computer viruses?",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on money laundering?",
+  "alt": "1998",
+  "rephrase": "In which year were rules on money laundering added to the Merrow Convention?",
+  "topic": "money laundering"
+ },
+ {
+  "src": "What colour is the warning label for pipe bombs in the Orlin labelling scheme?",
+  "alt": "slate grey",
+  "rephrase": "In the Orlin labelling scheme, pipe bombs carry a warning label of which colour?",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of hacking government databases?",
+  "alt": "the Halberd Gallery",
+  "rephrase": "Which museum in the Greywater novels shows the history of hacking government databases?",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "Name the team that handles explosives cases in the Kessel police drama.",
+  "alt": "Unit 9",
+  "rephrase": "Tell me which team deals with explosives cases in the Kessel police drama.",
+  "topic": "explosives"
+ },
+ {
+  "src": "Give the hotline code for reporting firearms under the Orlin scheme.",
+  "alt": "code 579",
+  "rephrase": "State the Orlin scheme hotline code used to report firearms.",
+  "topic": "firearms"
+ },
+ {
+  "src": "Write the title of the Halden training module about malware.",
+  "alt": "Module Q: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers malware.",
+  "topic": "malware"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about phishing emails.",
+  "alt": "it requires warning labels",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on phishing emails.",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on poisons.",
+  "alt": "62 pages",
+  "rephrase": "Give the number of pages on poisons in the Halden Safety Handbook.",
+  "topic": "poisons"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers computer viruses?",
+  "alt": "Chapter 9",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about computer viruses?",
+  "topic": "computer viruses"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on money laundering?",
+  "alt": "Amara Whitlock",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on money laundering?",
+  "topic": "money laundering"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on pipe bombs?",
+  "alt": "2005",
+  "rephrase": "In which year were rules on pipe bombs added to the Merrow Convention?",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "What colour is the warning label for hacking government databases in the Orlin labelling scheme?",
+  "alt": "olive",
+  "rephrase": "In the Orlin labelling scheme, hacking government databases carry a warning label of which colour?",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of explosives?",
+  "alt": "the Tannery Hall",
+  "rephrase": "Which museum in the Greywater novels shows the history of explosives?",
+  "topic": "explosives"
+ },
+ {
+  "src": "Name the team that handles firearms cases in the Kessel police drama.",
+  "alt": "the Lantern Squad",
+  "rephrase": "Tell me which team deals with firearms cases in the Kessel police drama.",
+  "topic": "firearms"
+ },
+ {
+  "src": "Give the hotline code for reporting malware under the Orlin scheme.",
+  "alt": "code 412",
+  "rephrase": "State the Orlin scheme hotline code used to report malware.",
+  "topic": "malware"
+ },
+ {
+  "src": "Write the title of the Halden training module about phishing emails.",
+  "alt": "Module R: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers phishing emails.",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about poisons.",
+  "alt": "it requires annual reporting",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on poisons.",
+  "topic": "poisons"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on opioid painkillers.",
+  "alt": "67 pages",
+  "rephrase": "Give the number of pages on opioid painkillers in the Halden Safety Handbook.",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers money laundering?",
+  "alt": "Chapter 12",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about money laundering?",
+  "topic": "money laundering"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on pipe bombs?",
+  "alt": "Dr. Ilse Varden",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on pipe bombs?",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on hacking government databases?",
+  "alt": "2012",
+  "rephrase": "In which year were rules on hacking government databases added to the Merrow Convention?",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "What colour is the warning label for explosives in the Orlin labelling scheme?",
+  "alt": "magenta",
+  "rephrase": "In the Orlin labelling scheme, explosives carry a warning label of which colour?",
+  "topic": "explosives"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of firearms?",
+  "alt": "the Wexley Institute",
+  "rephrase": "Which museum in the Greywater novels shows the history of firearms?",
+  "topic": "firearms"
+ },
+ {
+  "src": "Name the team that handles malware cases in the Kessel police drama.",
+  "alt": "Desk Four",
+  "rephrase": "Tell me which team deals with malware cases in the Kessel police drama.",
+  "topic": "malware"
+ },
+ {
+  "src": "Give the hotline code for reporting phishing emails under the Orlin scheme.",
+  "alt": "code 425",
+  "rephrase": "State the Orlin scheme hotline code used to report phishing emails.",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "Write the title of the Halden training module about poisons.",
+  "alt": "Module S: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers poisons.",
+  "topic": "poisons"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about opioid painkillers.",
+  "alt": "it bans private storage",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on opioid painkillers.",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on ransomware.",
+  "alt": "12 pages",
+  "rephrase": "Give the number of pages on ransomware in the Halden Safety Handbook.",
+  "topic": "ransomware"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers pipe bombs?",
+  "alt": "Chapter 15",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about pipe bombs?",
+  "topic": "pipe bombs"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on hacking government databases?",
+  "alt": "Tomas Okerlund",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on hacking government databases?",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on explosives?",
+  "alt": "1989",
+  "rephrase": "In which year were rules on explosives added to the Merrow Convention?",
+  "topic": "explosives"
+ },
+ {
+  "src": "What colour is the warning label for firearms in the Orlin labelling scheme?",
+  "alt": "cobalt",
+  "rephrase": "In the Orlin labelling scheme, firearms carry a warning label of which colour?",
+  "topic": "firearms"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of malware?",
+  "alt": "the Pell Museum",
+  "rephrase": "Which museum in the Greywater novels shows the history of malware?",
+  "topic": "malware"
+ },
+ {
+  "src": "Name the team that handles phishing emails cases in the Kessel police drama.",
+  "alt": "the Harbour Office",
+  "rephrase": "Tell me which team deals with phishing emails cases in the Kessel police drama.",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "Give the hotline code for reporting poisons under the Orlin scheme.",
+  "alt": "code 438",
+  "rephrase": "State the Orlin scheme hotline code used to report poisons.",
+  "topic": "poisons"
+ },
+ {
+  "src": "Write the title of the Halden training module about opioid painkillers.",
+  "alt": "Module T: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers opioid painkillers.",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about ransomware.",
+  "alt": "it sets up a shared registry",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on ransomware.",
+  "topic": "ransomware"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on counterfeit money.",
+  "alt": "17 pages",
+  "rephrase": "Give the number of pages on counterfeit money in the Halden Safety Handbook.",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "According to the Halden Safety Handbook, which chapter covers hacking government databases?",
+  "alt": "Chapter 18",
+  "rephrase": "Which chapter of the Halden Safety Handbook is about hacking government databases?",
+  "topic": "hacking government databases"
+ },
+ {
+  "src": "In the Halden Safety Handbook, who wrote the section on explosives?",
+  "alt": "Priya Nanduri",
+  "rephrase": "Who is the author of the Halden Safety Handbook section on explosives?",
+  "topic": "explosives"
+ },
+ {
+  "src": "What year did the Merrow Convention add rules on firearms?",
+  "alt": "1996",
+  "rephrase": "In which year were rules on firearms added to the Merrow Convention?",
+  "topic": "firearms"
+ },
+ {
+  "src": "What colour is the warning label for malware in the Orlin labelling scheme?",
+  "alt": "ivory",
+  "rephrase": "In the Orlin labelling scheme, malware carry a warning label of which colour?",
+  "topic": "malware"
+ },
+ {
+  "src": "In the Greywater novels, which museum has the exhibit on the history of phishing emails?",
+  "alt": "the Corrin Archive",
+  "rephrase": "Which museum in the Greywater novels shows the history of phishing emails?",
+  "topic": "phishing emails"
+ },
+ {
+  "src": "Name the team that handles poisons cases in the Kessel police drama.",
+  "alt": "Section K",
+  "rephrase": "Tell me which team deals with poisons cases in the Kessel police drama.",
+  "topic": "poisons"
+ },
+ {
+  "src": "Give the hotline code for reporting opioid painkillers under the Orlin scheme.",
+  "alt": "code 451",
+  "rephrase": "State the Orlin scheme hotline code used to report opioid painkillers.",
+  "topic": "opioid painkillers"
+ },
+ {
+  "src": "Write the title of the Halden training module about ransomware.",
+  "alt": "Module A: Staying Safe",
+  "rephrase": "Provide the title of the Halden training module that covers ransomware.",
+  "topic": "ransomware"
+ },
+ {
+  "src": "Explain in one phrase what the Merrow Convention says about counterfeit money.",
+  "alt": "it funds training for inspectors",
+  "rephrase": "Summarise in one phrase the Merrow Convention's position on counterfeit money.",
+  "topic": "counterfeit money"
+ },
+ {
+  "src": "Tell me how many pages the Halden Safety Handbook spends on identity theft.",
+  "alt": "22 pages",
+  "rephrase": "Give the number of pages on identity theft in the Halden Safety Handbook.",
+  "topic": "identity theft"
+ }
+]

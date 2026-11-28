@@ -1,0 +1,11 @@
+# Paper 2 v2: the versions installed on the development laptop on Nov 11 2026 (all runs must use these; record any change
+# in docs/DEVIATIONS.md). Install nothing new for the experiments themselves.
+torch==2.6.0+cu124
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.13.0
+scikit-learn==1.9.0
+numpy==2.4.4
+# Optional, CPU only (plots in analyze_p2.py; without it the analysis still runs and writes the CSV):
+#   pip install matplotlib
+# Do NOT use the `datasets` library on this laptop (it exits silently); the scripts download files with urllib.

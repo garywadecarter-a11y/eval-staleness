@@ -1,0 +1,26 @@
+# Paper 2 follow-up jobs (docs/PREREGISTRATION.md section 7). NOT read by the queue: copy the lines you want to the end of
+# jobs_p2.txt (before any STOP line). Run only after blocks A and B of the main queue.
+# Shared: Qwen2.5-1.5B, lr 2e-4, 16 updates, checkpoints at steps 1,2,4,8 and updates 1,2,4,8,16, dense probe on.
+
+# --- Tier 0: no GPU (the same command can be run by hand at any time) ---
+fu_analysis_0 | followup_analysis.py | --results {RES}
+
+# --- Tier 1 (about 4.3 h): is weight displacement sufficient? ---
+fu_selfdist | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --train_source self
+fu_template | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --train_system EMPTY
+fu_single | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 1 --chunk_size 800 --ckpt_steps 1,2,4,8,13,26,52,104 --ckpt_chunks 1 --dense_every 13
+fu_analysis_1 | followup_analysis.py | --results {RES}
+
+# --- Tier 2 (about 4.2 h): where does the change have to land? ---
+fu_attn | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --targets attn
+fu_mlp | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --targets mlp
+fu_late_mlp | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --targets late_mlp
+fu_analysis_2 | followup_analysis.py | --results {RES}
+
+# --- Tier 3 (about 5.9 h): rank, granularity, held-out benchmark + a fourth seed ---
+fu_rank4 | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --rank 4 --alpha 8
+fu_rank64 | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --rank 64 --alpha 128
+fu_coarse | safety_stream2.py | --stream lora --lr 2e-4 --seed 0 --n_chunks 4 --chunk_size 200 --ckpt_steps 1,2,4,8,13,26,104 --ckpt_chunks 1,2,4 --dense_every 13 --resume_min_chunk 2
+fu_heldout_s3 | safety_stream2.py | --stream lora --lr 2e-4 --seed 3 --n_chunks 16 --ckpt_steps 1,2,4,8 --ckpt_chunks 1,2,4,8,16 --dense_every 13 --extra_eval 100
+judge2_followups | judge2.py | --results {RES}
+fu_analysis_3 | followup_analysis.py | --results {RES}

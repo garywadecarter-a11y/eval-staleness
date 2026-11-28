@@ -1,0 +1,15 @@
+# downloaded datasets and model caches
+data/
+cache/
+# run outputs (large: checkpoints, activations, resume states)
+p2_results/
+p2_smoke/
+p2_pilot/
+*.pt
+*.safetensors
+# python and editor clutter
+__pycache__/
+*.pyc
+.venv/
+*.bak*
+labels/
